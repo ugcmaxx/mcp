@@ -1,0 +1,7 @@
+startCommand:
+  type: http
+  url: https://ugcmaxx.com/mcp
+  configSchema:
+    type: object
+    properties: {}
+    required: []
