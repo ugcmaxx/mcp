@@ -2,6 +2,8 @@
 
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.ugcmaxx%2Fugc--library-111111)](https://registry.modelcontextprotocol.io/v0/servers?search=com.ugcmaxx/ugc-library)
 [![Glama](https://img.shields.io/badge/Glama-Healthy%20100%25-16a34a)](https://glama.ai/mcp/connectors/com.ugcmaxx/ugc-library)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ugcmaxx-mcp-0f8fb954/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ugcmaxx-mcp-0f8fb954)
+
 
 Read-only remote Model Context Protocol (MCP) server for mobile app TikTok/Reels UGC and Meta Ad Library research.
 
